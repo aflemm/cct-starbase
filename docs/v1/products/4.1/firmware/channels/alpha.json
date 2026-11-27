@@ -115,6 +115,22 @@
         "sha256": "3e48a8d4a49f7c03308359be5c7b4bae6ff7ccaa0d71fb521e3916ac12262e4b"
       },
       "releaseNotes": "# SmartBeam 1.4.64 experimental beta\n\n- Disables Bluetooth controller modem sleep for beam-to-beam split-time comparison against 1.4.43, which enables mode 1 with the main crystal clock.\n- Uses the same firmware source as 1.4.43 and the standard development/beta profile with USB INFO logging. Effective configuration differs only in the version and Bluetooth modem-sleep settings derived from disabling sleep.\n- Normal development and production defaults continue to enable modem sleep. This package is an experimental build for the alpha stream.\n\nAll 12 SmartBeam host regression groups and the standard all-product configuration-policy checks passed. ESP-IDF build, signed-image verification, and package checksums passed. Physical timing, battery-current, and OTA qualification are pending.\n\nTo reproduce the experimental configuration, copy the committed sdkconfig.build to firmware/products/smartbeam/config/sdkconfig.dev, then invoke ./tools/firmware.sh smartbeam build. The wrapper increments the development version for the new build. For a normal sleep-enabled build, regenerate sdkconfig.dev from the normal defaults first.\n"
+    },
+    {
+      "version": "1.4.147",
+      "channel": "alpha",
+      "publishedAt": "2026-11-27T21:21:32Z",
+      "presentation": "automatic",
+      "compatibility": {
+        "minimumHardwareVersion": "0.0",
+        "minimumCurrentFirmwareVersion": "1.0.0"
+      },
+      "image": {
+        "url": "../releases/1.4.147/SmartBeam_OTA-1.4.147.bin",
+        "size": 610304,
+        "sha256": "f3e3492a8f895d97ec9cc6523116f88c6c2cd749b0ae278413121d745d55d5ae"
+      },
+      "releaseNotes": "# SmartBeam 1.4.147 alpha\n\n- Adds a Bluetooth read/write setting for shared beam use. SmartBeam saves the setting across restarts.\n- The setting defaults to off on existing devices and returns to off after a factory reset.\n\nAll 13 SmartBeam host test groups passed, including Bluetooth setting validation, storage reload, factory reset, and product configuration policy. OTA installation and persistence across a physical power cycle are pending bench verification.\n"
     }
   ]
 }
