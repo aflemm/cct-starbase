@@ -131,6 +131,22 @@
         "sha256": "f3e3492a8f895d97ec9cc6523116f88c6c2cd749b0ae278413121d745d55d5ae"
       },
       "releaseNotes": "# SmartBeam 1.4.147 alpha\n\n- Adds a Bluetooth read/write setting for shared beam use. SmartBeam saves the setting across restarts.\n- The setting defaults to off on existing devices and returns to off after a factory reset.\n\nAll 13 SmartBeam host test groups passed, including Bluetooth setting validation, storage reload, factory reset, and product configuration policy. OTA installation and persistence across a physical power cycle are pending bench verification.\n"
+    },
+    {
+      "version": "1.5.20",
+      "channel": "alpha",
+      "publishedAt": "2026-11-27T21:35:04Z",
+      "presentation": "automatic",
+      "compatibility": {
+        "minimumHardwareVersion": "0.0",
+        "minimumCurrentFirmwareVersion": "1.0.0"
+      },
+      "image": {
+        "url": "../releases/1.5.20/SmartBeam_OTA-1.5.20.bin",
+        "size": 610304,
+        "sha256": "1321014e8ea9301342425ec8a208648a1c1a206bd288ae0267160407f6f9f5a3"
+      },
+      "releaseNotes": "# SmartBeam 1.5.20 alpha\n\n- Adds a Bluetooth read/write setting for shared beam use. SmartBeam saves the setting across restarts.\n- The setting defaults to off on existing devices and returns to off after a factory reset.\n- Carries the shared-use change from the 1.4.147 alpha forward to the SmartBeam 1.5 development line.\n\nAll 13 SmartBeam host test groups passed, including Bluetooth setting validation, storage reload, factory reset, and product configuration policy. OTA installation and persistence across a physical power cycle are pending bench verification.\n"
     }
   ]
 }
