@@ -129,6 +129,22 @@
         "sha256": "0929012fd56cfbd2e75ccf42529c5e49543c8c62d64407bb3caedcc09359053a"
       },
       "releaseNotes": "# SmartBeam 1.4.84 beta\n\n- Returns to the standard beta/development profile with Bluetooth modem sleep enabled, mode 1, and the main crystal clock, following the sleep-disabled 1.4.64 alpha experiment.\n- Confirms Bluetooth modem sleep as the production plan, matching SmartBroom and Inner Light. User timing tests found modem sleep acceptable for timing accuracy.\n- Retains USB INFO logging and the standard BLE connection policy. No runtime sleep-disable override is applied during timing.\n\nAll 13 SmartBeam host release-gate groups, including the all-product configuration policy, passed. This records the reported timing-test conclusion without asserting a measured edge-to-phone delivery latency bound.\n"
+    },
+    {
+      "version": "1.5.0",
+      "channel": "beta",
+      "publishedAt": "2026-12-03T21:57:15Z",
+      "presentation": "automatic",
+      "compatibility": {
+        "minimumHardwareVersion": "0.0",
+        "minimumCurrentFirmwareVersion": "1.0.0"
+      },
+      "image": {
+        "url": "../releases/1.5.0/SmartBeam_OTA-1.5.0.bin",
+        "size": 659456,
+        "sha256": "7448c8f109b7e137674c5e76961f7fa1be0a60a61070237cbe44f252301e8269"
+      },
+      "releaseNotes": "# SmartBeam 1.5.0\n\n- Adds a Shared Beam setting for devices used by multiple people. SmartBeam saves the setting across restarts.\n- Shared Beam defaults to off, including after a factory reset or when upgrading from an earlier alpha. Enable it again using a SmartBeam app that supports Configuration Flags.\n"
     }
   ]
 }
