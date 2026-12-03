@@ -147,6 +147,22 @@
         "sha256": "1321014e8ea9301342425ec8a208648a1c1a206bd288ae0267160407f6f9f5a3"
       },
       "releaseNotes": "# SmartBeam 1.5.20 alpha\n\n- Adds a Bluetooth read/write setting for shared beam use. SmartBeam saves the setting across restarts.\n- The setting defaults to off on existing devices and returns to off after a factory reset.\n- Carries the shared-use change from the 1.4.147 alpha forward to the SmartBeam 1.5 development line.\n\nAll 13 SmartBeam host test groups passed, including Bluetooth setting validation, storage reload, factory reset, and product configuration policy. OTA installation and persistence across a physical power cycle are pending bench verification.\n"
+    },
+    {
+      "version": "1.5.61",
+      "channel": "alpha",
+      "publishedAt": "2026-12-03T21:07:26Z",
+      "presentation": "automatic",
+      "compatibility": {
+        "minimumHardwareVersion": "0.0",
+        "minimumCurrentFirmwareVersion": "1.0.0"
+      },
+      "image": {
+        "url": "../releases/1.5.61/SmartBeam_OTA-1.5.61.bin",
+        "size": 610304,
+        "sha256": "79ead65f9ee7c9394acd28753bbde42d102aeaece6d05d7e50097cf3a456f1b5"
+      },
+      "releaseNotes": "# SmartBeam 1.5.61 alpha\n\n- Replaces the Shared Beam BLE payload at Device Info characteristic `0x0106` with a four-byte little-endian Configuration Flags word. Shared Beam is bit 0.\n- Preserves the stored Shared Beam setting across firmware updates and restarts. A factory reset clears the setting.\n- BLE clients need the updated four-byte codec to change Shared Beam with this firmware.\n\nAll 13 SmartBeam host test groups passed, including GATT payload validation,\npersistence, factory reset, and product configuration policy. OTA installation\nand persistence across a physical power cycle await bench testing.\n"
     }
   ]
 }
