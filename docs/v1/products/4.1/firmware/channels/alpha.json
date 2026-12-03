@@ -163,6 +163,22 @@
         "sha256": "79ead65f9ee7c9394acd28753bbde42d102aeaece6d05d7e50097cf3a456f1b5"
       },
       "releaseNotes": "# SmartBeam 1.5.61 alpha\n\n- Replaces the Shared Beam BLE payload at Device Info characteristic `0x0106` with a four-byte little-endian Configuration Flags word. Shared Beam is bit 0.\n- Preserves the stored Shared Beam setting across firmware updates and restarts. A factory reset clears the setting.\n- BLE clients need the updated four-byte codec to change Shared Beam with this firmware.\n\nAll 13 SmartBeam host test groups passed, including GATT payload validation,\npersistence, factory reset, and product configuration policy. OTA installation\nand persistence across a physical power cycle await bench testing.\n"
+    },
+    {
+      "version": "1.5.101",
+      "channel": "alpha",
+      "publishedAt": "2026-12-03T21:38:46Z",
+      "presentation": "automatic",
+      "compatibility": {
+        "minimumHardwareVersion": "0.0",
+        "minimumCurrentFirmwareVersion": "1.0.0"
+      },
+      "image": {
+        "url": "../releases/1.5.101/SmartBeam_OTA-1.5.101.bin",
+        "size": 610304,
+        "sha256": "8d422951d48a48179c70429eef3c9589cbfb75b3b3f4303ca36c5ba69c654cd0"
+      },
+      "releaseNotes": "# SmartBeam 1.5.101 alpha\n\n- Saves Configuration Flags as a 32-bit word in shared local storage. Shared Beam is bit 0 and persists across restarts after it is set.\n- Ignores Shared Beam values saved by earlier alphas. After upgrading from an earlier alpha, Shared Beam starts off until enabled again. Factory reset also turns it off.\n- Keeps the four-byte little-endian BLE payload introduced in 1.5.61 at Device Info characteristic `0x0106`.\n\nAll 13 SmartBeam host test groups passed, including persistence across a\nsimulated reboot, the hard cutover from the legacy key, and factory reset.\nPhysical OTA installation and power-cycle testing remain pending.\n"
     }
   ]
 }
